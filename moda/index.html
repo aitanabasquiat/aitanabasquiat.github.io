@@ -1,0 +1,262 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Aitana Basquiat Sportswear</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a portfolio sent with an application to a premium sportswear brand; image first, short plain text that answers the job ad
+   IDEA every chapter answers one thing the ad asks for: silhouette and functional detail, technical fabric, 2D pattern to digital sample, drape and fit, concept and colour
+   PICTURE a sporty four-look mosaic under the name; numbered chapters with the ad's need on the left and the images below
+   COLOUR near-black ground so the renders glow, white type, hot pink accent from her own palette
+   TYPE Archivo expanded 800 display, Archivo text
+   LAYOUT laptop: name band then edge-to-edge mosaics; phone: swipe rows and stacked spreads */
+:root{color-scheme:dark;--bg:#0c0b0c;--ink:#f6f3f4;--soft:#a9a2a6;--line:#2a2729;--pink:#ff4f8b}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+.pad{padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+h1,h2{font-stretch:125%;font-weight:800;letter-spacing:-.025em;line-height:.98;margin:0}
+h1{font-size:clamp(48px,9vw,140px)}
+h2{font-size:clamp(34px,5.4vw,80px)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px 40px;padding-top:clamp(28px,4vw,56px);padding-bottom:22px}
+.who{font-size:clamp(17px,1.6vw,21px);max-width:30ch;margin:0}
+.who b{color:var(--pink)}
+.btn{display:inline-block;margin-top:16px;background:var(--pink);color:#fff;font-weight:700;padding:11px 20px;border-radius:999px;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;padding-block:14px;border-top:1px solid var(--line);font-weight:700;font-stretch:125%}
+nav a{text-decoration:none;color:var(--soft)}
+nav a:hover{color:var(--pink)}
+.mosaic{display:grid;gap:4px}
+.mosaic figure{margin:0;overflow:hidden;background:#161416;position:relative}
+.mosaic figcaption{position:absolute;left:10px;bottom:10px;background:rgba(12,11,12,.78);font-size:13px;font-weight:600;padding:3px 9px}
+.hero{grid-template-columns:repeat(4,minmax(0,1fr));height:min(78svh,760px)}
+@media(max-width:700px){.hero{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:72%;overflow-x:auto;scroll-snap-type:x mandatory;height:70svh}.hero figure{scroll-snap-align:start}}
+.chap{padding-top:clamp(56px,8vw,120px)}
+.chap-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px 40px;margin-bottom:22px}
+.chap-head p{margin:0;max-width:44ch;color:var(--soft);font-size:17px}
+.tag{display:block;color:var(--pink);font-weight:700;font-size:15px;margin-bottom:10px;font-stretch:100%;letter-spacing:0}
+/* chapter grids */
+.chap-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px clamp(24px,5vw,80px);align-items:start;margin-bottom:26px}
+.chap-head .txt p{margin:0 0 12px;color:var(--soft);font-size:17px;max-width:52ch}
+.chap-head .txt p b{color:var(--ink);font-weight:700}
+.num{display:block;color:var(--pink);font-weight:800;font-size:15px;margin-bottom:10px;font-stretch:100%;letter-spacing:0}
+.tech{grid-template-columns:2fr 1fr 1fr;grid-template-rows:repeat(2,clamp(200px,22vw,380px))}
+.tech .sq,.tech .tall{grid-row:span 2}
+.pair{display:grid;grid-template-columns:minmax(0,2.55fr) minmax(0,1fr);gap:4px;margin-top:4px}
+.pair figure{margin:0;position:relative;overflow:hidden;background:#161416}
+.pair img{height:auto}.pair .fill img{position:absolute;inset:0;height:100%}
+.pair figcaption{position:absolute;left:10px;bottom:10px;background:rgba(12,11,12,.78);font-size:13px;font-weight:600;padding:3px 9px}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(20px,4vw,60px);align-items:center;padding-top:clamp(40px,6vw,80px)}
+.intro p{margin:0 0 14px;font-size:clamp(17px,1.5vw,20px);max-width:46ch}
+.intro .btn{margin-top:4px}
+.talk img{height:auto;border-radius:2px}
+.chap-head h2{font-size:clamp(30px,4.2vw,62px)}
+.fab{grid-template-columns:1.25fr 1fr 1fr 1fr;grid-template-rows:repeat(2,clamp(200px,22vw,360px))}
+.fab .big{grid-row:span 2}.fab .w2{grid-column:span 2}
+.c3 img,.wins img,.sign img{height:auto}
+.wins{grid-template-columns:repeat(4,minmax(0,1fr));margin-top:4px}
+.sign{grid-template-columns:1.405fr 1.611fr;margin-top:4px}
+.drape{grid-template-columns:repeat(4,minmax(0,1fr));height:clamp(260px,26vw,480px)}
+.mosaic.range{display:flex;flex-direction:column;gap:4px}
+.range .row{display:flex;gap:4px}
+.range .row figure{flex:var(--r) 1 0;aspect-ratio:var(--r);min-width:0}
+.range img{width:100%;height:100%;object-fit:cover}
+.offer{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;margin-top:22px}
+.offer div{background:#161416;padding:18px 20px}
+.offer h3{margin:0 0 6px;font-size:17px;font-stretch:125%}
+.offer p{margin:0;color:var(--soft);font-size:15px}
+@media(max-width:700px){
+ .chap-head{grid-template-columns:1fr}
+ .intro{grid-template-columns:1fr}
+ .pair{grid-template-columns:1fr}.pair .fill{height:150vw}
+ .tech{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-auto-rows:62vw}.tech .sq{grid-column:span 2;grid-row:auto;height:auto;aspect-ratio:1}.tech .tall{grid-row:span 2}
+ .fab{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-auto-rows:46vw}.fab .big{grid-column:span 2;grid-row:auto;height:120vw}
+ .wins{grid-template-columns:1fr 1fr}.sign{grid-template-columns:1fr}
+ .drape{grid-template-columns:1fr 1fr;height:auto;grid-auto-rows:92vw}
+ .range .r1{flex-wrap:wrap}.range .r1 figure:first-child{flex-basis:100%}.range .r2{display:grid;grid-template-columns:1fr 1fr}.range .r2 figure{aspect-ratio:auto}.range .r2 img{height:auto}
+ .offer{grid-template-columns:1fr}
+}
+.small{font-size:13px;color:var(--soft);margin-top:8px}
+.range video{display:block;width:100%;height:100%;object-fit:cover;background:#161416}
+.range figure{margin:0;position:relative;overflow:hidden;background:#161416}
+.range figcaption{position:absolute;left:10px;bottom:10px;background:rgba(12,11,12,.78);font-size:13px;font-weight:600;padding:3px 9px}
+@media(max-width:700px){.range .r2 video{height:auto}}
+.tools{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tools span{border:1px solid var(--soft);border-radius:999px;padding:3px 12px;font-size:14px;font-weight:600}
+.tools span.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.clients{display:flex;flex-wrap:wrap;gap:8px 28px;font-stretch:125%;font-weight:800;font-size:clamp(22px,2.4vw,30px);margin:18px 0 10px}
+.foot{margin-top:clamp(56px,8vw,120px);padding-block:clamp(40px,6vw,80px);background:var(--pink);color:#0c0b0c;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px 40px}
+.foot a{font-weight:800;font-stretch:125%;font-size:clamp(20px,2.4vw,30px);text-decoration:none;display:block}
+</style>
+
+<header class="pad">
+  <div class="top">
+    <div>
+      <h1>Aitana<br>Basquiat</h1>
+    </div>
+    <div>
+      <p class="who">Diseño de moda deportiva y técnica en <b>CLO 3D</b>. Veo la prenda entera, con su patrón, su tejido y su caída, antes de que exista la primera muestra física.</p>
+      <a class="btn" href="https://vimeo.com/820828928">Ver videoreel ▶</a>
+    </div>
+  </div>
+</header>
+
+<section class="mosaic hero" aria-label="Selección">
+  <figure><img src="img/bikini.jpg" alt="Top halter estampado y short negro de efecto mojado sobre maniquí" style="object-position:50% 45%"></figure>
+  <figure><img src="img/barragan-front.jpg" alt="Sudadera de malla perforada con capucha, bolsillos y mangas de tul" style="object-position:50% 20%"></figure>
+  <figure><img src="img/fenty-shimmer.jpg" alt="Mono turquesa ajustado con cinturón, Shimmer · Fenty Beauty" style="object-position:50% 30%"></figure>
+  <figure><img src="img/la-senal.jpg" alt="Look completo de The Sign: top corto, mangas globo y pantalón ancho con bandas metálicas" style="object-position:50% 40%"></figure>
+</section>
+
+<div class="pad">
+  <nav aria-label="Capítulos"><a href="#silueta">Silueta y detalle</a><a href="#tejido">Tejido técnico</a><a href="#clo">Patrón y muestra digital</a><a href="#caida">Caída y fit</a><a href="#concepto">Concepto y color</a><a href="#movimiento">En movimiento</a><a href="#oficio">Cómo trabajo</a><a href="#deporte">Por qué deporte</a></nav>
+</div>
+
+<section class="intro pad">
+  <div>
+    <p>Llevo en el 3D desde 2016. No vengo del patronaje clásico, sino del arte digital: empecé diseñando ropa en Marvelous Designer y hoy trabajo en CLO 3D. Esa mezcla de mirada artística y confección digital es lo que aporto a cada prenda.</p>
+    <p>En 2024 fui ponente en el CLO Virtual Summit, donde hablé de CLO como herramienta creativa.</p>
+    <a class="btn" href="https://www.youtube.com/watch?v=0hoCi9yxWSo&amp;t=2258s">Ver mi charla en CLO ▶</a>
+  </div>
+  <a class="talk" href="https://www.youtube.com/watch?v=0hoCi9yxWSo&amp;t=2258s"><img src="img/clo-summit.jpg" alt="Captura de mi charla en el CLO Virtual Summit 2024, con CLO 3D abierto" loading="lazy"></a>
+</section>
+
+<section class="chap pad" id="silueta">
+  <div class="chap-head">
+    <h2><span class="num">01</span>Silueta, corte y detalle funcional</h2>
+    <div class="txt">
+      <p>En ropa deportiva el detalle tiene que servir para algo. Diseño líneas de corte que siguen el movimiento del cuerpo, costuras que no rozan, bolsillos que se pueden usar corriendo, cinturillas elásticas, cremalleras y capuchas que ajustan.</p>
+      <p>Lo pruebo todo sobre el avatar en movimiento, así que antes de pedir la muestra ya sé si una pieza tira, sobra o se arruga.</p>
+    </div>
+  </div>
+  <div class="mosaic tech">
+    <figure class="sq"><img src="img/bushido-cover.jpg" alt="Casco y sudadera técnica negra" loading="lazy"><figcaption>Bushido</figcaption></figure>
+    <figure class="tall"><img src="img/techwear-2.jpg" alt="Chaqueta técnica negra con bolsillos de cuero y pantalón amplio" loading="lazy"><figcaption>Serendipia</figcaption></figure>
+    <figure class="tall"><img src="img/bushido-badman.jpg" alt="Sudadera con capucha y pantalón técnico negros" loading="lazy"><figcaption>Bad man</figcaption></figure>
+  </div>
+  <div class="pair">
+    <figure><img src="img/clo-serendipia.jpg" alt="Conjunto techwear en CLO 3D junto a sus patrones 2D" loading="lazy"></figure>
+    <figure class="fill"><img src="img/techwear-1.jpg" alt="El mismo conjunto techwear renderizado, con arnés, bolsillos y casco" loading="lazy" style="object-position:50% 30%"><figcaption>Serendipia · render final</figcaption></figure>
+  </div>
+  <p class="small">Serendipia en CLO 3D: a la izquierda, la prenda simulada con todas sus costuras; en el centro, el patrón 2D completo, con cinturilla elástica, fuelles y bolsillos; a la derecha, el render final.</p>
+</section>
+
+<section class="chap pad" id="tejido">
+  <div class="chap-head">
+    <h2><span class="num">02</span>Tejido técnico, visto de cerca</h2>
+    <div class="txt">
+      <p>En CLO cada tejido lleva sus propiedades físicas: elasticidad en trama y urdimbre, peso, grosor y rigidez. Por eso una malla perforada, un acolchado o un punto de compresión se comportan en pantalla como lo harán puestos.</p>
+      <p>Trabajo el material hasta el primer plano, con la perforación, el ribete, la cremallera o el pespunte del acolchado, para que el render sirva para decidir y no solo para enseñar.</p>
+    </div>
+  </div>
+  <div class="mosaic fab">
+    <figure class="big"><img src="img/fuente-atlantico.jpg" alt="Vestido Atlántico completo: cuello de canalé, chaqueta acolchada con tachas y falda plisada" loading="lazy" style="object-position:50% 45%"><figcaption>Atlántico · La Fuente de la Vida</figcaption></figure>
+    <figure><img src="img/barragan-malla.jpg" alt="Primer plano de malla perforada, bolsillos ribeteados y manga de tul" loading="lazy"><figcaption>Malla perforada y ribete</figcaption></figure>
+    <figure><img src="img/tex-acolchado.jpg" alt="Primer plano de acolchado y cremallera central" loading="lazy"><figcaption>Acolchado</figcaption></figure>
+    <figure><img src="img/tex-cremallera.jpg" alt="Primer plano de cremallera y tejido" loading="lazy"><figcaption>Cremallera y tejido</figcaption></figure>
+    <figure><img src="img/fuente-manga.jpg" alt="Primer plano de manga y plisado" loading="lazy"><figcaption>Canalé y plisado</figcaption></figure>
+    <figure class="w2"><img src="img/spring-detalle.jpg" alt="Primer plano de chaqueta de piqué turquesa con cuello de pedrería, vivos mostaza y botones metálicos" loading="lazy"><figcaption>Piqué, pedrería y vivos · Spring</figcaption></figure>
+  </div>
+</section>
+
+<section class="chap pad" id="clo">
+  <div class="chap-head">
+    <h2><span class="num">03</span>Del patrón 2D a la muestra digital</h2>
+    <div class="txt">
+      <p>Cada prenda empieza en la ventana de patrones de CLO. Monto piezas y costuras, la simulo sobre el avatar, ajusto y repito. Cada vuelta tarda minutos, no semanas, y reduce las muestras físicas que hay que pedir al taller.</p>
+      <p>El patrón, las medidas y las vistas salen del mismo archivo, así que la información técnica para patronistas y talleres está lista desde el principio.</p>
+    </div>
+  </div>
+  <div class="mosaic c3">
+    <figure><img src="img/puffy-1.jpg" alt="Puffy Jacket rosa, render final" loading="lazy"><figcaption>Puffy Jacket · render final</figcaption></figure>
+  </div>
+  <div class="mosaic wins">
+    <figure><img src="img/proceso-1.jpg" alt="Patrón base de la chaqueta en CLO 3D" loading="lazy"><figcaption>Patrón base</figcaption></figure>
+    <figure><img src="img/proceso-2.jpg" alt="Paneles acolchados y cremallera en CLO 3D" loading="lazy"><figcaption>Acolchado y cremallera</figcaption></figure>
+    <figure><img src="img/clo-manga.jpg" alt="Manga fruncida con patrón radial en CLO 3D" loading="lazy"><figcaption>Manga fruncida</figcaption></figure>
+    <figure><img src="img/clo-cojin.jpg" alt="Volúmenes acolchados con piezas circulares en CLO 3D" loading="lazy"><figcaption>Volúmenes</figcaption></figure>
+  </div>
+  <div class="mosaic sign">
+    <figure><img src="img/sign-escena.jpg" alt="The Sign: conjunto rosa con mangas globo en sala de azulejo verde" loading="lazy"><figcaption>The Sign · CLO Conference 2024</figcaption></figure>
+    <figure><img src="img/clo-patron.jpg" alt="Ventana de CLO 3D con chaqueta en 3D y sus patrones en 2D" loading="lazy"><figcaption>Patrón 2D y prenda 3D</figcaption></figure>
+  </div>
+</section>
+
+<section class="chap pad" id="caida">
+  <div class="chap-head">
+    <h2><span class="num">04</span>Caída, volumen y fit</h2>
+    <div class="txt">
+      <p>Cuanta más tela hay en movimiento, más fácil es que algo falle. Digital Narcissus lleva capas y volantes simulados pieza a pieza.</p>
+      <p>En el clay render, sin color ni textura, se ve solo cómo cae y cómo se mueve la prenda, que es justo lo que hay que revisar en una prueba de fit.</p>
+    </div>
+  </div>
+  <div class="mosaic drape">
+    <figure><img src="img/narcissus-color.jpg" alt="Vestido de volantes en tonos rosa y marrón" loading="lazy"><figcaption>Render final</figcaption></figure>
+    <figure><img src="img/narcissus-clay-1.jpg" alt="Clay render del vestido de frente" loading="lazy"><figcaption>Clay · frente</figcaption></figure>
+    <figure><img src="img/narcissus-clay-2.jpg" alt="Clay render del vestido de perfil" loading="lazy"><figcaption>Clay · perfil</figcaption></figure>
+    <figure><img src="img/narcissus-clay-3.jpg" alt="Clay render del vestido de espalda" loading="lazy"><figcaption>Clay · espalda</figcaption></figure>
+  </div>
+</section>
+
+<section class="chap pad" id="concepto">
+  <div class="chap-head">
+    <h2><span class="num">05</span>Concepto, color e identidad</h2>
+    <div class="txt">
+      <p>Una cápsula necesita una idea que la sostenga. He creado campañas para El Corte Inglés, un editorial con recreaciones de Yves Saint Laurent, Vivienne Westwood y Schiaparelli, y colecciones propias con paleta y estampado propios.</p>
+      <p>Paso del moodboard a la prenda sin perder la línea, y adapto el lenguaje visual a cada marca.</p>
+    </div>
+  </div>
+  <div class="mosaic range">
+    <div class="row r1"><figure style="--r:1.3333"><img src="img/mw-ysl.jpg" alt="Vestidos Mondrian en escenario rojo, azul y amarillo" loading="lazy"><figcaption>YSL · Mondrian · editorial MW</figcaption></figure><figure style="--r:.5629"><img src="img/eci-pride.jpg" alt="Traje de flores con los colores del arcoíris" loading="lazy"><figcaption>Orgullo · El Corte Inglés</figcaption></figure><figure style="--r:.707"><img src="img/mw-westwood.jpg" alt="Conjunto de punto con estampado Keith Haring" loading="lazy"><figcaption>Westwood · Haring</figcaption></figure></div>
+    <div class="row r2"><figure style="--r:.5625"><img src="img/cholita.jpg" alt="Camisa estampada y falda roja" loading="lazy"><figcaption>Cholita Cochabambina</figcaption></figure><figure style="--r:.5625"><img src="img/flower-dress.jpg" alt="Vestido con cola de flores" loading="lazy"><figcaption>Flowers dress</figcaption></figure><figure style="--r:.707"><img src="img/mw-schiaparelli.jpg" alt="Traje de chaqueta y vestido esqueleto" loading="lazy"><figcaption>Schiaparelli · Desk suit</figcaption></figure><figure style="--r:.7502"><img src="img/mw-skeleton.jpg" alt="Vestido esqueleto negro ante un telón rojo" loading="lazy"><figcaption>Schiaparelli · Skeleton dress</figcaption></figure></div>
+  </div>
+</section>
+
+<section class="chap pad" id="movimiento">
+  <div class="chap-head">
+    <h2><span class="num">06</span>Prendas en movimiento</h2>
+    <div class="txt">
+      <p>Una prenda se entiende de verdad cuando se mueve. Animo los looks sobre el avatar para ver cómo trabajan el vuelo, el volante, el plisado y el peso del tejido al andar, bailar o girar.</p>
+      <p>En <b>Locamente</b> (Las Grecas) vestí doce looks distintos en CLO 3D para un vídeo musical. Estas piezas sirven igual para un lookbook animado, una web de producto o redes.</p>
+    </div>
+  </div>
+  <div class="mosaic range">
+    <div class="row r2"><figure style="--r:.5625"><video src="vid/locamente.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Doce looks de Locamente bailando"></video><figcaption>Locamente · 12 looks en CLO 3D</figcaption></figure><figure style="--r:.5625"><video src="vid/atlantico.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Vestido Atlántico en movimiento"></video><figcaption>La Fuente de la Vida · Atlántico</figcaption></figure><figure style="--r:.5625"><video src="vid/lashe.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Look con balaclava entre flores"></video><figcaption>Balaclava y flores</figcaption></figure></div>
+  </div>
+</section>
+
+<section class="chap pad" id="oficio">
+  <div class="chap-head" style="margin-bottom:0">
+    <h2><span class="num">07</span>Cómo trabajo con una marca</h2>
+    <div class="txt">
+      <p>Desde 2016 hago muestras digitales de colección para diseñadores y marcas de moda, parte de ellas bajo acuerdo de confidencialidad.</p>
+    </div>
+  </div>
+  <div class="offer">
+    <div><h3>Antes de fabricar</h3><p>Prototipo digital de cada prenda para aprobar silueta, color y tejido sin esperar muestras.</p></div>
+    <div><h3>Con patronistas y talleres</h3><p>Patrones, medidas y vistas salen del mismo archivo de CLO, listos para la ficha técnica.</p></div>
+    <div><h3>Para vender</h3><p>Renders de catálogo, lookbook y redes sin necesidad de shooting.</p></div>
+  </div>
+  <div class="clients"><span>El Corte Inglés</span><span>3INA</span><span>CLO Conference</span></div>
+  <div class="tools"><span class="on">CLO 3D</span><span class="on">Photoshop</span><span>Illustrator</span><span>Marvelous Designer</span><span>Cinema 4D</span><span>Blender</span><span>Substance Painter</span><span>ZBrush</span><span>After Effects</span></div>
+</section>
+
+<section class="chap pad" id="deporte">
+  <div class="chap-head" style="margin-bottom:0">
+    <h2><span class="num">08</span>Por qué quiero diseñar moda deportiva</h2>
+    <div class="txt">
+      <p>He trabajado con diseñadores de moda y para marcas como <b>Desigual</b> y <b>Hugo Boss</b>, y he aplicado <b>patronaje Zero Waste</b>, donde cada pieza se encaja para no desperdiciar tela. No ha sido en ropa deportiva, pero sí con lo que la ropa deportiva exige: precisión en el patrón, respeto por el material y prendas pensadas para producirse de verdad.</p>
+      <p>En mi trabajo he desarrollado <b>mallas perforadas, acolchados tipo plumífero, canalé, plisados, tul, cinturillas elásticas y cremalleras técnicas</b>, ajustando en CLO su elasticidad, peso y caída hasta que se comportan como el tejido real.</p>
+      <p>La moda deportiva me atrae porque es donde el diseño y la tecnología van más de la mano: tejidos que comprimen, transpiran y secan rápido, costuras que no rozan y cortes que acompañan el movimiento. Cada proyecto nuevo es para mí un reto y una ocasión de aprender, y una marca nativa en IA que quiere ver sus prendas antes de fabricarlas es exactamente el sitio donde mi forma de trabajar suma desde el primer día.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="foot pad">
+  <div>
+    <h2 style="font-size:clamp(32px,4.6vw,64px)">Aitana Basquiat</h2>
+    <p style="margin:8px 0 0;font-weight:600">Diseño de moda deportiva en 3D · Remoto desde España</p>
+  </div>
+  <div><a href="mailto:aitanabasquiat@gmail.com">aitanabasquiat@gmail.com</a><a href="tel:+34606998468">+34 606 998 468</a><a href="https://vimeo.com/820828928">Videoreel en Vimeo</a><a href="https://www.instagram.com/aitana_basquiat/">@aitana_basquiat</a></div>
+</footer>
+
+</body></html>

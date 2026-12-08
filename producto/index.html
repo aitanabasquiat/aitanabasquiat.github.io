@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Aitana Basquiat · Producto 3D</title>
+<meta name="description" content="Portfolio de una artista 3D de producto: packshots de cosmética, packaging, cerámica y diseño de producto con despieces, más animación de producto para marcas. Página oscura con vídeos en bucle y renders sin recortar, ordenada por tipo de encargo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+<style>
+/* VOICE a portfolio sent to product, packaging and brand studios; precise, calm, image first
+   IDEA a studio showreel page: motion first, every chapter answers what this kind of company hires for
+   PICTURE the new reel playing beside her strongest stills, edge to edge under the name
+   COLOUR near-black ground so renders glow, white type, one accent from her own work
+   TYPE Archivo expanded 800 display, Archivo text
+   LAYOUT name band, hero mosaic, short intro, numbered chapters with justified rows that never crop, contact footer */
+
+:root{color-scheme:dark;--bg:#0c0b0c;--ink:#f6f3f4;--soft:#a9a2a6;--line:#2a2729;--acc:#7fd4ff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+img,video{display:block;width:100%;height:100%;object-fit:cover;background:#161416}
+a{color:inherit}
+.pad{padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+h1,h2{font-stretch:125%;font-weight:800;letter-spacing:-.025em;line-height:.98;margin:0;text-wrap:balance}
+h1{font-size:clamp(46px,8.6vw,132px)}
+h2{font-size:clamp(30px,4.2vw,62px)}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px 40px;padding-top:clamp(28px,4vw,56px);padding-bottom:22px}
+.who{font-size:clamp(17px,1.6vw,21px);max-width:34ch;margin:0}
+.who b{color:var(--acc)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-block;background:var(--acc);color:#0c0b0c;font-weight:800;padding:11px 20px;border-radius:999px;text-decoration:none}
+.btn.ghost{background:none;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line)}
+nav{display:flex;flex-wrap:wrap;gap:6px 22px;padding-block:14px;border-top:1px solid var(--line);font-weight:700;font-stretch:125%}
+nav a{text-decoration:none;color:var(--soft)}nav a:hover{color:var(--acc)}
+.hero{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+.hero figure{margin:0;overflow:hidden;position:relative;background:#161416;aspect-ratio:9/16}
+.hero figcaption,.range figcaption{position:absolute;left:10px;bottom:10px;background:rgba(12,11,12,.8);font-size:13px;font-weight:600;padding:3px 9px;max-width:calc(100% - 20px)}
+@media(max-width:700px){.hero{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:72%;overflow-x:auto;scroll-snap-type:x mandatory}.hero figure{scroll-snap-align:start}}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,4vw,60px);padding-top:clamp(40px,6vw,80px)}
+.intro p{margin:0 0 14px;font-size:clamp(17px,1.5vw,20px);max-width:48ch}
+.intro .big{font-size:clamp(22px,2.2vw,30px);font-weight:700;font-stretch:112%;line-height:1.25;max-width:26ch}
+.intro .big b{color:var(--acc)}
+.chap{padding-top:clamp(56px,8vw,120px)}
+.chap-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px clamp(24px,5vw,80px);align-items:start;margin-bottom:24px}
+.chap-head .txt p{margin:0 0 12px;color:var(--soft);font-size:17px;max-width:54ch}
+.chap-head .txt p b{color:var(--ink)}
+.num{display:block;color:var(--acc);font-weight:800;font-size:15px;margin-bottom:10px;font-stretch:100%;letter-spacing:0}
+.range{display:flex;flex-direction:column;gap:4px}
+.range .row{display:flex;gap:4px}
+.range figure{flex:var(--r) 1 0;aspect-ratio:var(--r);margin:0;position:relative;overflow:hidden}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 0;padding:0;list-style:none}
+.chips li{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:14px;color:var(--soft)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:22px}
+.steps div{background:#161416;padding:18px 20px}
+.steps h3{margin:0 0 6px;font-size:17px;font-stretch:125%}
+.steps p{margin:0;color:var(--soft);font-size:15px}
+footer{margin-top:clamp(64px,9vw,130px);border-top:1px solid var(--line);padding-block:40px 60px;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:30px}
+footer h2{font-size:clamp(30px,4vw,56px)}
+footer p{margin:0 0 8px;color:var(--soft)}footer p b{color:var(--ink)}
+.others a{display:block;font-weight:700;font-stretch:118%;text-decoration:none;padding:10px 0;border-bottom:1px solid var(--line)}
+.others a:hover{color:var(--acc)}
+@media(max-width:700px){
+ .chap-head,.intro,footer{grid-template-columns:1fr}
+ .steps{grid-template-columns:1fr 1fr}
+ .range .row{flex-wrap:wrap}
+ .range .row figure{flex-basis:calc(50% - 2px);aspect-ratio:auto;height:auto}
+ .range .row figure img,.range .row figure video{height:auto}
+ .range .row figure:only-child,.range .row figure.wide{flex-basis:100%}
+}
+@media(prefers-reduced-motion:reduce){video{animation:none}}
+</style></head><body>
+<header class="top pad"><h1>Aitana<br>Basquiat</h1><div><p class="who">Artista 3D de <b>producto</b>. Packshot, materiales, iluminación y animación de producto en Cinema 4D y Blender.</p><div class="btns"><a class="btn" href="https://vimeo.com/820828928">Ver showreel en Vimeo</a><a class="btn ghost" href="#contacto">Contacto</a></div></div></header>
+<nav class="pad"><a href="#cosmetica">Cosmética</a><a href="#packaging">Packaging</a><a href="#escena">Producto en escena</a><a href="#diseno">Diseño y despiece</a><a href="#motion">Motion para marca</a><a href="#contacto">Contacto</a></nav>
+<section class="hero" aria-label="Selección"><figure><video src="vid/reel-producto.mp4" autoplay muted loop playsinline preload="auto" aria-label="Reel de producto · 34 s"></video><figcaption>Reel de producto · 34 s</figcaption></figure><figure><img src="img/3ina-popup.jpg" alt="3INA · The No-Rules Stick"><figcaption>3INA · The No-Rules Stick</figcaption></figure><figure><img src="img/mateus-ilustracion.jpg" alt="Mateus · ilustración de producto"><figcaption>Mateus · ilustración de producto</figcaption></figure><figure><img src="img/opi.jpg" alt="Laca de uñas · packshot"><figcaption>Laca de uñas · packshot</figcaption></figure></section>
+<section class="intro pad"><p class="big">Vidrio, líquido, cerámica, metal: el material <b>es</b> el producto.</p><div><p>Modelo el producto desde plano o referencia, construyo sus materiales con precisión y lo ilumino como en un estudio de fotografía. Después lo animo: que caiga, que gire, que se abra, que cambie de color.</p><p>Entrego stills en alta para web y catálogo, despieces técnicos y piezas animadas en todos los formatos de redes. He trabajado para 3INA, Moomph Cosmetics, Mateus, BBVA (con WeAreCP) y El Corte Inglés.</p></div></section>
+<section class="chap pad" id="cosmetica"><div class="chap-head"><div><span class="num">01</span><h2>Packshot y animación de cosmética</h2></div><div class="txt"><p>Barra de color, perfume y laca de uñas: tres envases con problemas de material muy distintos. <b>Plástico mate con logo grabado, vidrio tallado con líquido ámbar, esmalte brillante</b> con reflejos limpios.</p><p>Cada pieza sale como still de catálogo y como animación vertical para lanzamiento.</p></div></div><div class="range"><div class="row"><figure style="--r:0.5625"><video src="vid/3ina.mp4" autoplay muted loop playsinline preload="metadata" aria-label="3INA · animación de lanzamiento"></video><figcaption>3INA · animación de lanzamiento</figcaption></figure><figure style="--r:1.0"><img src="img/3ina-cover.jpg" alt="3INA · still" loading="lazy"><figcaption>3INA · still</figcaption></figure><figure style="--r:0.5625"><video src="vid/coco.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Perfume · animación"></video><figcaption>Perfume · animación</figcaption></figure></div><div class="row"><figure style="--r:1.0"><img src="img/coco.jpg" alt="Perfume · luz de estudio" loading="lazy"><figcaption>Perfume · luz de estudio</figcaption></figure><figure style="--r:1.0"><img src="img/coco-front.jpg" alt="Perfume · frontal" loading="lazy"><figcaption>Perfume · frontal</figcaption></figure><figure style="--r:1.0"><img src="img/opi.jpg" alt="Laca de uñas" loading="lazy"><figcaption>Laca de uñas</figcaption></figure><figure style="--r:0.5625"><video src="vid/opi.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Laca de uñas · cambio de color"></video><figcaption>Laca de uñas · cambio de color</figcaption></figure></div></div></section><section class="chap pad" id="packaging"><div class="chap-head"><div><span class="num">02</span><h2>Packaging y paletas · Moomph Cosmetics</h2></div><div class="txt"><p>Para <b>Moomph Cosmetics</b> diseñé en 3D las paletas de sombras y su caja exterior, con el personaje de la marca impreso en el propio producto. Preparé los renders para venta online y la plantilla de impresión de la caja.</p><p>El mismo modelo se usó después en el spot de lanzamiento.</p></div></div><div class="range"><div class="row"><figure style="--r:1.0"><img src="img/moomph-mockup-palette.jpg" alt="Paleta abierta · mockup" loading="lazy"><figcaption>Paleta abierta · mockup</figcaption></figure><figure style="--r:1.0"><img src="img/moomph-box.jpg" alt="Caja exterior · mockup" loading="lazy"><figcaption>Caja exterior · mockup</figcaption></figure><figure style="--r:1.0"><img src="img/moomph-palette-together.jpg" alt="Paleta y caja" loading="lazy"><figcaption>Paleta y caja</figcaption></figure></div><div class="row"><figure style="--r:1.7094"><img src="img/moomph-ext-front.jpg" alt="Paleta Cyborg 02 · caja" loading="lazy"><figcaption>Paleta Cyborg 02 · caja</figcaption></figure><figure style="--r:1.7778"><video src="vid/moomph-project.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Project M · el producto en el spot"></video><figcaption>Project M · el producto en el spot</figcaption></figure></div></div></section><section class="chap pad" id="escena"><div class="chap-head"><div><span class="num">03</span><h2>Producto en escena · Mateus</h2></div><div class="txt"><p>Para la marca de cerámica <b>Mateus</b> hice renders de catálogo de la colección Oyster en todos sus colores y escenas surrealistas animadas para redes.</p><p>Un mismo modelo sirve para la ficha de producto sobre blanco y para la campaña con dirección de arte.</p></div></div><div class="range"><div class="row"><figure style="--r:0.8"><video src="vid/mateus-anim.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Mateus · animación"></video><figcaption>Mateus · animación</figcaption></figure><figure style="--r:0.8"><video src="vid/mateus-colors.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Mateus · colores de la colección"></video><figcaption>Mateus · colores de la colección</figcaption></figure><figure style="--r:0.5625"><img src="img/mateus-ilustracion.jpg" alt="Mateus · ilustración" loading="lazy"><figcaption>Mateus · ilustración</figcaption></figure></div><div class="row"><figure style="--r:1.0"><img src="img/mateus-pink.jpg" alt="Oyster · rosa" loading="lazy"><figcaption>Oyster · rosa</figcaption></figure><figure style="--r:1.0"><img src="img/mateus-yellow.jpg" alt="Oyster · amarillo" loading="lazy"><figcaption>Oyster · amarillo</figcaption></figure><figure style="--r:1.7778"><img src="img/mateus-surreal.jpg" alt="Escena surrealista" loading="lazy"><figcaption>Escena surrealista</figcaption></figure></div><div class="row"><figure style="--r:1.4149"><img src="img/mateus-proyectos.jpg" alt="Mateus x Aitana Basquiat · selección" loading="lazy"><figcaption>Mateus x Aitana Basquiat · selección</figcaption></figure></div></div></section><section class="chap pad" id="diseno"><div class="chap-head"><div><span class="num">04</span><h2>Diseño de producto y despiece</h2></div><div class="txt"><p>Para un bolso-estuche con piezas imantadas desarrollé el modelo completo: vistas técnicas para la <b>solicitud de patente</b>, despieces que explican cómo se monta y renders de tienda online en varios acabados.</p><p>También la animación de apertura que enseña el producto en uso.</p></div></div><div class="range"><div class="row"><figure style="--r:1.7778"><video src="vid/assaad.mp4" autoplay muted loop playsinline preload="metadata" aria-label="Animación de montaje"></video><figcaption>Animación de montaje</figcaption></figure><figure style="--r:1.0"><img src="img/assaad-explode.jpg" alt="Despiece" loading="lazy"><figcaption>Despiece</figcaption></figure></div><div class="row"><figure style="--r:1.0"><img src="img/assaad-diagonal.jpg" alt="Vista diagonal" loading="lazy"><figcaption>Vista diagonal</figcaption></figure><figure style="--r:1.0"><img src="img/assaad-front.jpg" alt="Vista frontal" loading="lazy"><figcaption>Vista frontal</figcaption></figure></div></div></section><section class="chap pad" id="motion"><div class="chap-head"><div><span class="num">05</span><h2>Motion para marca</h2></div><div class="txt"><p>Animación de la tarjeta <b>BBVA Aqua Más</b> para la agencia WeAreCP: la tarjeta en 3D, su interfaz en la app y los mensajes de producto.</p><p>Entregada en 16:9, 9:16, 1:1 y 4:3 para televisión, redes y exterior.</p></div></div><div class="range"><div class="row"><figure style="--r:1.7778"><video src="vid/bbva.mp4" autoplay muted loop playsinline preload="metadata" aria-label="BBVA Aqua Más · WeAreCP"></video><figcaption>BBVA Aqua Más · WeAreCP</figcaption></figure></div></div><div class="steps"><div><h3>Modelado</h3><p>Desde plano, CAD, foto o boceto. Medidas reales.</p></div><div><h3>Materiales</h3><p>Vidrio, líquidos, plásticos, cerámica, metal, tejido y etiquetas con relieve.</p></div><div><h3>Luz y cámara</h3><p>Iluminación de estudio, packshot limpio o escena con dirección de arte.</p></div><div><h3>Animación y entrega</h3><p>Stills en alta, despieces y vídeo en todos los formatos.</p></div></div></section>
+<footer class="pad" id="contacto"><div><h2>¿Hablamos?</h2><p style="margin-top:16px"><b>aitanabasquiat@gmail.com</b></p><p><b>+34 606 998 468</b></p><p>Alcázar de San Juan · remoto o presencial</p><p>Instagram @aitana_basquiat · <a href="https://vimeo.com/820828928">Showreel</a></p></div><div class="others"><p>Otros portfolios</p><a href="../moda/">Moda y ropa 3D →</a><a href="../belleza/">Publicidad de belleza y moda →</a><a href="../arte/">Arte digital y animación →</a></div></footer>
+</body></html>
